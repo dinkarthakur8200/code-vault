@@ -1,0 +1,22 @@
+{
+  "name": "mern-pdf-extractor-frontend",
+  "version": "1.0.0",
+  "description": "A CLI-based application for extracting text from PDF files using the MERN stack.",
+  "main": "src/cli.js",
+  "scripts": {
+    "start": "node src/cli.js"
+  },
+  "dependencies": {
+    "axios": "^0.21.1",
+    "inquirer": "^8.2.0"
+  },
+  "devDependencies": {},
+  "keywords": [
+    "MERN",
+    "PDF",
+    "Extractor",
+    "CLI"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
